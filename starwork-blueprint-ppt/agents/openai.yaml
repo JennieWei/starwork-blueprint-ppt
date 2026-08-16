@@ -1,0 +1,4 @@
+interface:
+  display_name: "StarWork 蓝图 PPT"
+  short_description: "生成米白钴蓝、结构清晰且保留完整逻辑的系统蓝图风图片版 PPT"
+  default_prompt: "使用 $starwork-blueprint-ppt 将这份内容制作成一套结构完整、不过度提炼的 16:9 中文图片版 PPT。"
